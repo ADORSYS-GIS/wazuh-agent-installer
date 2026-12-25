@@ -33,7 +33,7 @@ jobs:
           shared-key: "bust-cache-1"
 
       - name: Install CI tools
-        uses: taiki-e/install-action@d9be7d8cda89035c9c843f78bd44d4f72d8403d4
+        uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c
         with:
           tool: cargo-machete, cargo-nextest, cargo-llvm-cov
 
